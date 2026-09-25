@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employer Registration | CareerMatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+    <main class="auth-shell" style="width: min(100%, 760px);">
+        <section class="auth-card">
+            <div class="auth-brand">
+                <div class="brand-mark">CM</div>
+                <div>
+                    <p class="eyebrow">EMPLOYER / ORGANIZATION</p>
+                    <h1>Employer Registration</h1>
+                </div>
+            </div>
+            <div class="verification-banner" hidden>
+                <div>
+                    <h2>Registration Submitted</h2>
+                    <p>Your employer account is currently pending verification. A school administrator will review your submitted information before you can post opportunities.</p>
+                </div>
+                <span class="status-pill">PENDING VERIFICATION</span>
+            </div>
+            <form class="registration-form" data-registration-form novalidate>
+                <div class="registration-grid">
+                    <label>Full Name
+                        <input type="text" name="fullName" placeholder="Alicia Reyes" required>
+                    </label>
+                    <label>Position / Job Title
+                        <input type="text" name="position" placeholder="Recruitment Manager" required>
+                    </label>
+                    <label>Email
+                        <input type="email" name="email" placeholder="you@example.com" required>
+                    </label>
+                    <label>Contact Number
+                        <input type="tel" name="phone" placeholder="09XXXXXXXXX" required>
+                    </label>
+                    <label class="full-width">Company / Organization Name
+                        <input type="text" name="companyName" placeholder="TechNova Solutions" required>
+                    </label>
+                    <label class="full-width">Company / Organization Address
+                        <input type="text" name="companyAddress" placeholder="Makati City, Philippines" required>
+                    </label>
+                    <label class="full-width">Company Details / Description
+                        <textarea name="companyDetails" placeholder="Describe your organization, industry, and recruitment goals."></textarea>
+                    </label>
+                    <label class="full-width">Upload Supporting Document
+                        <input type="file" name="supportingDocument" accept=".pdf,.doc,.docx,image/*">
+                    </label>
+                </div>
+                <button type="submit" class="primary-button auth-button">Submit for Employer Verification</button>
+                <div class="auth-links">
+                    <a href="register.html">Back to Registration</a>
+                    <a href="login.html">Back to Login</a>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

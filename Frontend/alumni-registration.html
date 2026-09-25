@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni Registration | CareerMatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+    <main class="auth-shell" style="width: min(100%, 760px);">
+        <section class="auth-card">
+            <div class="auth-brand">
+                <div class="brand-mark">CM</div>
+                <div>
+                    <p class="eyebrow">SSCR ALUMNI</p>
+                    <h1>Alumni Registration</h1>
+                </div>
+            </div>
+            <div class="verification-banner" hidden>
+                <div>
+                    <h2>Verification Submitted</h2>
+                    <p>Your alumni account is currently pending verification by the school administrator.</p>
+                </div>
+                <span class="status-pill">PENDING VERIFICATION</span>
+            </div>
+            <form class="registration-form" data-registration-form novalidate>
+                <div class="registration-grid">
+                    <label class="full-width">Full Name
+                        <input type="text" name="fullName" placeholder="Juan Dela Cruz" required>
+                    </label>
+                    <label>Email
+                        <input type="email" name="email" placeholder="you@example.com" required>
+                    </label>
+                    <label>Contact Number
+                        <input type="tel" name="phone" placeholder="09XXXXXXXXX" required>
+                    </label>
+                    <label>Graduation Year
+                        <input type="number" name="graduationYear" min="1950" max="2100" placeholder="2024" required>
+                    </label>
+                    <label>Degree / Program
+                        <input type="text" name="degree" placeholder="BS Information Technology" required>
+                    </label>
+                    <label class="full-width">Other relevant alumni information
+                        <textarea name="details" placeholder="Share your involvement, achievements, or relevant career background."></textarea>
+                    </label>
+                    <label class="full-width">Upload proof/document showing that the person is an SSCR alumnus
+                        <input type="file" name="alumniProof" accept=".pdf,.doc,.docx,image/*">
+                    </label>
+                </div>
+                <button type="submit" class="primary-button auth-button">Submit for Alumni Verification</button>
+                <div class="auth-links">
+                    <a href="register.html">Back to Registration</a>
+                    <a href="login.html">Back to Login</a>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

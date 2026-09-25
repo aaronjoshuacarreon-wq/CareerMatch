@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | CareerMatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+    <main class="auth-shell">
+        <section class="auth-card">
+            <div class="auth-brand">
+                <div class="brand-mark">CM</div>
+                <div>
+                    <p class="eyebrow">CAREERMATCH</p>
+                    <h1>Sign In</h1>
+                </div>
+            </div>
+            <form id="login-form" class="auth-form" novalidate>
+                <label for="login-email">Email
+                    <input id="login-email" type="text" name="email" placeholder="you@example.com" autocomplete="email" required>
+                </label>
+                <label for="login-password">Password
+                    <input id="login-password" type="password" name="password" placeholder="••••••••" autocomplete="current-password" required>
+                </label>
+                <button type="submit" class="primary-button auth-button">Login</button>
+                <div class="auth-links">
+                    <a href="forgot-password.html">Forgot Password</a>
+                    <a href="register.html">Register</a>
+                </div>
+                <p id="login-feedback" class="form-feedback" hidden></p>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
