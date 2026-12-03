@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerMatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page-role="student">
+    <header>
+        <div class="logo"><span>CM</span><h2>CareerMatch</h2></div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="aimatch.html">AI Match</a>
+            <a href="savedj.html">Saved Jobs</a>
+            <a href="application.html">Applications</a>
+            <a href="messages.html">Messages</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+        <div class="user"><span class="account-label">Student Account</span><button class="logout-button" type="button">Logout</button><span class="notification">🔔</span><div class="avatar">JD</div></div>
+    </header>
+    <main>
+        <section class="welcome">
+            <div><p class="small-title">SAN SEBASTIAN COLLEGE–RECOLETOS MANILA</p><h1>Welcome to CareerMatch</h1><p>Discover internships and job opportunities that match your skills, education, and career goals.</p></div>
+            <div class="welcome-buttons"><a href="#all-opportunities" class="primary-button">Browse Jobs</a><a href="aimatch.html" class="secondary-button">AI Match</a></div>
+        </section>
+        <section class="job-search" aria-label="Search jobs">
+            <div><p class="small-title">FIND YOUR NEXT OPPORTUNITY</p><h2>Search jobs that fit your future</h2></div>
+            <form id="job-search-form" class="search-form"><label class="sr-only" for="job-search">Search jobs, skills, or companies</label><input id="job-search" type="search" placeholder="Search jobs, skills, or companies..." autocomplete="off"><button type="submit" class="primary-button">Search</button></form>
+        </section>
+        <section class="section" id="recommended-jobs">
+            <div class="section-heading"><div><h2>Recommended for You</h2><p>Opportunities recommended based on your profile.</p></div><a href="aimatch.html">Run AI Match</a></div>
+            <div id="recommended-grid" class="job-grid"></div>
+        </section>
+        <section class="section" id="all-opportunities">
+            <div class="section-heading"><div><h2>All Opportunities</h2><p>Explore jobs and internships from the CareerMatch community.</p></div><span id="results-count" class="results-count"></span></div>
+            <div id="all-jobs-grid" class="job-grid"></div><p id="empty-results" class="empty-results" hidden>No opportunities match your search.</p><nav id="pagination" class="pagination" aria-label="Job results pages"></nav>
+        </section>
+        <section class="section"><div class="section-heading"><h2>Your Skills</h2><a href="profile.html">Edit</a></div><div class="skills"><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Flutter</span><span>Java</span><span>UI/UX Design</span></div></section>
+        <section class="section"><div class="section-heading"><div><h2>Application Status</h2><p>Keep track of your recent applications.</p></div><a href="application.html">View all</a></div><div class="application-card"><div><strong>Software Development Intern</strong><p>TechNova Solutions</p></div><span class="status">Under Review</span></div></section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
